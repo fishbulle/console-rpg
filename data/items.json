@@ -1,18 +1,18 @@
 {
     "sword": {
-        "name": "Sword",
+        "name": "sword",
         "description": "A sharp blade, perfect for close combat.",
         "damage": 10,
         "value": 50
     },
     "shield": {
-        "name": "Shield",
+        "name": "shield",
         "description": "A sturdy shield that can block attacks.",
         "defense": 5,
         "value": 40
     },
     "potion": {
-        "name": "Health Potion",
+        "name": "health potion",
         "description": "A potion that restores health when consumed.",
         "heal_amount": 20,
         "value": 25

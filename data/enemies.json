@@ -10,5 +10,23 @@
         "hp": 200,
         "attack": 18,
         "defense": 10
+    },
+    "skeleton": {
+        "name": "Skeleton",
+        "hp": 50,
+        "attack": 8,
+        "defense": 4
+    },
+    "bandit": {
+        "name": "Bandit",
+        "hp": 40,
+        "attack": 10,
+        "defense": 3
+    },
+    "giant_spider": {
+        "name": "Giant Spider",
+        "hp": 35,
+        "attack": 7,
+        "defense": 2
     }
 }

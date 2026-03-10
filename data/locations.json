@@ -9,7 +9,7 @@
     },
     "forest": {
         "name": "Dark Forest",
-        "description": "A dark and dense forest.",
+        "description": "A dark and dense forest. You can barely see your way around.",
         "exits": {
             "south": "village"
         }

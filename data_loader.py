@@ -12,6 +12,6 @@ def load_json(filename):
 
 
 # Load all game data
-rooms = load_json("rooms.json")
+locations = load_json("locations.json")
 enemies = load_json("enemies.json")
 items = load_json("items.json")
