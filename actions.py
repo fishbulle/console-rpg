@@ -1,13 +1,33 @@
 from colorama import Fore
-from helper import display
+from helper import display, get_input
 from rolls import get_random_loot
 from data_loader import locations
+import random
 
 
 def build_action_options(location):
-    options = list(location["exits"].keys())  # e.g. ["north", "south"]
-    options.append("chest")
-    return options
+    """Only movement options based on available exits."""
+    return list(location["exits"].keys())
+
+
+def spawn_chest():
+    """30% chance of a chest spawning."""
+    return random.random() < 0.30
+
+
+def spawn_enemy():
+    """30% chance of an enemy spawning."""
+    return random.random() < 0.30
+
+
+def first_spawn(player, location):
+    """Handles the initial spawn, always has a chest."""
+    display(f"\nYou find yourself in {location['description'].lower()}", Fore.YELLOW)
+    display(f"Exits: {', '.join(location['exits'].keys())}", Fore.BLACK)
+    display("\nYou spot a chest nearby!", Fore.YELLOW)
+    action = get_input("Open chest or move? [chest/move]: ", ["chest", "move"])
+    if action == "chest":
+        open_chest(player)
 
 
 def handle_action(player, location, action):
