@@ -1,0 +1,14 @@
+{
+    "goblin": {
+        "name": "Goblin",
+        "hp": 30,
+        "attack": 6,
+        "defense": 2
+    },
+    "troll": {
+        "name": "Troll",
+        "hp": 200,
+        "attack": 18,
+        "defense": 10
+    }
+}

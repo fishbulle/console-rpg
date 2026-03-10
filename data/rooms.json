@@ -1,0 +1,17 @@
+{
+    "village": {
+        "name": "Village Square",
+        "description": "A quiet village square.",
+        "exits": {
+            "north": "forest",
+            "east": "shop"
+        }
+    },
+    "forest": {
+        "name": "Dark Forest",
+        "description": "A dark and dense forest.",
+        "exits": {
+            "south": "village"
+        }
+    }
+}
