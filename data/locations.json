@@ -13,5 +13,12 @@
         "exits": {
             "south": "village"
         }
+    },
+    "shop": {
+        "name": "General Store",
+        "description": "A small shop filled with various items and supplies.",
+        "exits": {
+            "west": "village"
+        }
     }
 }

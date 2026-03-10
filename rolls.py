@@ -21,7 +21,7 @@ def get_random_loot():
     return random.choice(list(items.values()))
 
 
-def get_random_enemy_encounter():
+def get_random_enemy():
     return random.choice(list(enemies.values()))
 
 
