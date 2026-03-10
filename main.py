@@ -43,8 +43,14 @@ def game_loop(player):
         action = get_input("\n> ", options)
 
         if action == "quit":
-            display("\nFarewell, adventurer!", Fore.YELLOW)
-            break
+            confirm = get_input(
+                "Are you sure you want to quit? [yes/no]: ", ["yes", "no"]
+            )
+            if confirm == "yes":
+                display("\nFarewell, adventurer!", Fore.YELLOW)
+                break
+            else:
+                continue  # back to action selection
 
         location = handle_action(player, location, action)
 

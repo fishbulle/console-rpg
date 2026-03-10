@@ -20,6 +20,9 @@ def spawn_enemy():
     return random.random() < 0.30
 
 
+# TODO: add more complex spawn logic later (e.g. based on location type)
+
+
 def first_spawn(player, location):
     """Handles the initial spawn, always has a chest."""
     display(f"\nYou find yourself in {location['description'].lower()}", Fore.YELLOW)
